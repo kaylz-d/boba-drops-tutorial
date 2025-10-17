@@ -1,0 +1,15 @@
+body {
+    color: #541675;
+    text-align: center;
+    font-family: "Pixelify Sans", sans-serif;
+    background-color: rgb(212, 244, 248);
+}
+
+li {
+    font-weight: bold;
+}
+
+.gov {
+    color: rgb(164, 18, 147);
+    font-weight: normal;
+}
